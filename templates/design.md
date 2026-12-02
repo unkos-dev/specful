@@ -44,7 +44,8 @@ diagram often carries this better than prose.}
 ## Interfaces and dependencies
 
 {The contracts this subject offers and consumes: APIs, commands, file formats, protocols, events, or library boundaries.
-Link canonical interface definitions rather than duplicating them.}
+Name the versioned standard or specification (or, for a living standard, its dated snapshot or commit) where the
+contract depends on a specific version, and link canonical interface definitions rather than duplicating them.}
 
 ## Data and state
 

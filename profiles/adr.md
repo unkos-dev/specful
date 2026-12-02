@@ -89,6 +89,19 @@ completeness checklist.
 An ADR outcome says "chosen option: X, because ...", never "the system MUST". A decision whose outcome needs to bind
 mints a Requirement and links it back through `governed-by`.
 
+When a decision departs from an applicable external standard, name the primary standard, edition (or, for a living
+standard, a dated snapshot or commit), target level where the standard defines tiers, and clause, quoting or pinning its
+normative force in Context and problem statement or Decision drivers. If the primary source is unavailable, do not cite
+an edition, pin, or clause number from memory; raise the gap to the maintainer or track it in the change plan, and do
+not mark the record complete until the exact reference is supplied or verified. Include conforming to the standard in
+Considered options only when it was both materially viable and considered for the decision. Where historical evidence
+shows conformance was ruled out beforehand, record what ruled it out in Context and problem statement or Decision
+drivers; if conformance was not considered at the time, record later standard findings as later knowledge rather than
+original rationale. Record the resulting risk and compensating controls under Consequences, and note conditions that
+should trigger reconsideration (such as a new standard edition or higher assurance target) in More information. Any
+resulting binding obligation lives in a Requirement citing this ADR through `governed-by`, per
+[External standards](requirement.md#external-standards).
+
 ## Relationship to MADR
 
 This profile derives from the MADR 4.0.0 complete template and is tighter than MADR on every axis it touches: a

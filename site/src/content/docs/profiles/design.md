@@ -56,7 +56,9 @@ exception: it is optional and is removed completely when it adds nothing.
 - **Structure**: the current parts and how they fit together: components, modules, layers, or services and their
   relationships. A diagram often carries this better than prose.
 - **Interfaces and dependencies**: the contracts this subject offers and consumes: APIs, commands, file formats,
-  protocols, events, or library boundaries. Links canonical interface definitions rather than duplicating them.
+  protocols, events, or library boundaries. Name the versioned standard or specification (or, for a living standard, its
+  dated snapshot or commit) where the contract depends on a specific version, and link canonical interface definitions
+  rather than duplicating them.
 - **Data and state**: what the subject stores or owns, its shape and lifetime, where it lives, and which operations
   mutate it. Includes configuration that changes runtime behaviour and its consequences.
 - **Runtime behaviour**: how the subject behaves when exercised, the main flows from trigger to outcome, with ordering,

@@ -26,6 +26,7 @@ fn split_site_frontmatter(source: &str) -> (&str, &str) {
 
 fn normalise_site_links(body: &str) -> String {
     body.replace("](/specful/profiles/adr/#", "](adr.md#")
+        .replace("](/specful/profiles/requirement/#", "](requirement.md#")
         .replace("](/specful/profiles/requirement/)", "](requirement.md)")
         .replace("](/specful/profiles/design/)", "](design.md)")
         .replace("](/specful/", "](https://unkos-dev.github.io/specful/")

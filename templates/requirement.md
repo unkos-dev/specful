@@ -42,8 +42,11 @@ quantitative.}
 ## Rationale
 
 {Why the obligation exists: the need it serves, who or what depends on it, and the consequence or risk of not meeting
-it. Keep it concise and do not restate the Statement. Cite sources through ordinary Markdown links where a standard,
-issue, decision, or user need motivates the obligation.}
+it. Keep it concise and do not restate the Statement. Link the motivating issue, decision, or user need where relevant.
+Where an external standard applies, cite the primary source with its edition (or living-standard snapshot or commit),
+clause, and target level where tiered, quote or pin the operative text preserving its normative force, and distinguish
+normative clauses, informative guidance, and project extensions or departures (recording durable architectural
+departures in a governing ADR). Omit standards text when no external standard applies.}
 
 ## Acceptance criteria
 

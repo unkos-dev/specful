@@ -50,9 +50,11 @@ is `specful-requirement`, `specful-design`, and `specful-adr`. `specful-plan` pl
 
 ## Interfaces and dependencies
 
-Each skill uses Agent Skills frontmatter for its name and trigger description, followed by Markdown instructions that a
-harness loads when the skill applies. Skills that require the CLI declare a `compatibility` line requiring `specful` on
-`PATH`, carrying no version number: nothing reads it, and the installer pins skills to a release tag. Authoring and
+`plugin/plugin.json` conforms to the Agent Plugins 1.0.0 manifest schema vendored and pinned in
+`tests/plugin_package.rs`. Each skill uses frontmatter from the Agent Skills living specification (checked against the
+`skills-ref` commit pinned in `.mise.toml`) for its name and trigger description, followed by Markdown instructions that
+a harness loads when the skill applies. Skills that require the CLI declare a `compatibility` line requiring `specful`
+on `PATH`, carrying no version number: nothing reads it, and the installer pins skills to a release tag. Authoring and
 review skills read their bundled `references/profiles/` files offline (and authoring skills can also invoke
 `specful profile <kind>`), so cross-profile links resolve inside each self-contained skill directory without network
 access or adopter-local `templates/` files. Planning, implementation, and review skills also use repository artifacts as
