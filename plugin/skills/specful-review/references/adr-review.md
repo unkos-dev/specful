@@ -8,6 +8,10 @@ Inspect the durable decision record and the smallest linked artifacts needed to 
 - the context and decision drivers make the durable choice and its forces clear;
 - considered options are materially viable, distinct, and evaluated against the drivers;
 - the outcome names a choice and credible reason, while consequences include material trade-offs;
+- when the decision departs from an applicable external standard, the record follows the profile's departure rules:
+  pinning the primary edition (or living-standard snapshot or commit), target tier where defined, clause, and normative
+  force, listing conformance in Considered options only when materially viable and considered without inventing
+  retrospective rationale, and recording resulting risk and compensating controls under Consequences;
 - More information, where present, does not restate a `satisfies`, `governed-by`, `supersedes`, or `superseded-by`
 relationship the frontmatter already carries;
 - lifecycle state, supersession, and relationships are appropriate, and the ADR does not bind the system or become a

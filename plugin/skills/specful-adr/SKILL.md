@@ -29,7 +29,10 @@ lifecycle rules, and the [Requirement versus ADR](references/profiles/adr.md#req
    convention; record retirement separately if that convention would otherwise modify or remove the archived original.
 3. For a new record, complete the placeholders. State the decision in present tense; represent the credible alternatives
    honestly rather than as strawmen for a preferred answer; record negative consequences with the same care as positive
-   ones. An ADR with no credible alternative or no downside is advertising, not a decision record.
+   ones. When the decision departs from an applicable external standard, read the project's adopted edition (or
+   living-standard snapshot or commit) of the primary source first and follow the
+   [ADR profile](references/profiles/adr.md#sections) departure rules; never cite a clause from memory if the source is
+   unavailable. An ADR with no credible alternative or no downside is advertising, not a decision record.
 4. Lifecycle belongs to the maintainer: a new record starts proposed, and only the maintainer accepts, deprecates, or
    supersedes. A change to the architectural choice, its scope, or its operative conditions requires supersession. When
    superseding an ADR, run `specful trace <OLD-ADR-ID>` to find every Requirement and Design citing it in `governed-by`
@@ -53,3 +56,9 @@ lifecycle rules, and the [Requirement versus ADR](references/profiles/adr.md#req
   binding retry obligation lives in a Requirement citing this ADR through `governed-by`.
 - **Blurred:** An ADR embeds module layouts, API field tables, and rollout checklists under `Decision outcome`.
   **Clean:** Current module structure and interfaces live in a Design citing this ADR, and rollout steps live in a plan.
+- **Blurred:** An ADR decides to skip a normative security control because "the checklist is too strict", without naming
+  the standard clause, addressing conformance, or stating compensating controls. **Clean:**
+  `Context and problem statement` or `Decision drivers` cites the primary standard edition, tier where defined, clause,
+  and normative force, `Considered options` includes conformance when viable and considered (or Context records prior
+  exclusion or later findings without inventing rationale), `Consequences` records resulting risk and compensating
+  controls, and any resulting obligation lives in a Requirement citing this ADR through `governed-by`.

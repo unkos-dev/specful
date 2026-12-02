@@ -98,11 +98,14 @@ it cites.
 
 - A Requirement's Statement section uses at least one uppercase BCP 14 keyword (MUST, MUST NOT, SHOULD, SHOULD NOT,
   MAY), names the acting system or component and the triggering condition, and states an observable, checkable
-  behaviour.
+  behaviour. Where an external standard applies, Rationale cites the primary edition, clause, and target level where
+  tiered in plain prose, preserving normative force and distinguishing informative guidance and project extensions or
+  departures.
 - A Design explains how one coherent subject currently works, in declarative present-tense prose, covering the canonical
   section set as a completeness baseline.
-- An ADR records a decision event with its alternatives and reasoning; its outcome says "chosen option: X, because ...",
-  never "the system MUST".
+- An ADR records a decision event with its alternatives and reasoning, including durable departures from an applicable
+  external standard with their resulting risk and compensating controls; its outcome says "chosen option: X, because
+  ...", never "the system MUST".
 
 Every required section heading in the scaffold stays, exactly as written; where a section does not apply, keep the
 heading and state why. More information is optional on every artifact kind, as is an ADR's Pros and cons of the options,

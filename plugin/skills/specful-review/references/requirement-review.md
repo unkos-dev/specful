@@ -15,6 +15,10 @@ material claim. Check whether:
   artifacts;
 - `governed-by` relationships are exact, each cited ADR being the one whose rationale the obligation embodies, and the
   Requirement does not duplicate that rationale;
+- when an external standard applies, Rationale follows the profile's External standards rule: citing the primary
+  source's edition (or living-standard snapshot or commit), clause, and target tier where defined, preserving normative
+  force, separating informative guidance and project extensions or departures without attributing overshoot to the
+  standard, and recording justification (plus compensating controls for departures) in Rationale or a `governed-by` ADR;
 - the obligation has a reason to exist under the profile: something genuinely binds observable behaviour, or an
   externally imposed contract applies, as the ADR profile's Requirement versus ADR section states;
 - a maintainer with no prior context can detect a violation from the Statement and acceptance criteria, so a record that
@@ -23,6 +27,7 @@ material claim. Check whether:
 - the file sits under the scope that owns the obligation.
 
 Report design leakage only when it constrains how the system must work without an externally imposed contract. Do not
-report a stated not-applicable reason merely because it is brief, infer missing implementation detail where the
-obligation does not need it, or turn a preference for prose style into a finding; a prose preference without a
-purpose-fit consequence remains unreportable.
+report a stated not-applicable reason merely because it is brief, demand a standards citation or "not applicable"
+boilerplate for an ordinary internal obligation with no applicable external standard, infer missing implementation
+detail where the obligation does not need it, or turn a preference for prose style into a finding; a prose preference
+without a purpose-fit consequence remains unreportable.
