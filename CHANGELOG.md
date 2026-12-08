@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [0.6.2](https://github.com/unkos-dev/specful/compare/v0.6.1...v0.6.2) - 2026-12-08
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.6.1](https://github.com/unkos-dev/specful/compare/v0.6.0...v0.6.1) - 2026-12-02
 
 ### Added
