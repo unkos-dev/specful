@@ -1,7 +1,7 @@
 # Pinned tools for justfile recipes and agent hooks. CI uses the same pins
 # through mise-action for tools shared with local checks.
 [tools]
-jactionlint = "2.7.0"
+jactionlint = "2.7.1"
 # Documentation site toolchain (site/): bun install and bun run build.
 bun = "1.4.5"
 gitleaks = "8.30.1"
