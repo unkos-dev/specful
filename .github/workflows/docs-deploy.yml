@@ -31,7 +31,7 @@ jobs:
       # caching left at its default-on, and this build feeds the Pages publish directly, so
       # nothing in its path gets a cache a stale or poisoned entry could taint.
       - name: Install bun (mise, uncached)
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           # renovate: datasource=github-releases depName=jdx/mise extractVersion=^v(?<version>.+)$
           version: "2026.11.14"
